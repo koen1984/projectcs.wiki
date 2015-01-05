@@ -4,7 +4,7 @@
 * NetworkX (Python library)[link](http://networkx.github.io)
 * Gephi for visualising networks [link](https://gephi.org)
 
-## Stuff to read
+## Articles to read
 * [Barabasi Network Science Book](http://barabasilab.neu.edu/networksciencebook/)
 * [Barabasi Network Course](http://barabasilab.neu.edu/courses/phys5116/)
 
