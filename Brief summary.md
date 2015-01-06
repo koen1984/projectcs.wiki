@@ -1,5 +1,6 @@
-[Erdos-Reyni](http://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
-Random graph.
+# [Erdos-Reyni](http://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model)
+Random graph. May refer to either of two closely related models.
+Original Erdos-Reyni model randomly picks one of all possible models with _n_ nodes and _m_ edges.
 
 [Watts and Strogatz](http://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
 Small-world graph.
