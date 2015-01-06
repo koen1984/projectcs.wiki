@@ -3,7 +3,7 @@ Random graph.
 
 [Watts and Strogatz](http://en.wikipedia.org/wiki/Watts_and_Strogatz_model)
 Small-world graph.
-Create circle of _n_ nodes. Connect every node with _k_ nearest neighbours (left and right). Loop over every node clockwise. For every node look only at edges with neighbours right from it. Rewire edge with possibility _b_. Rewire to any node it isn't already connected to, or itself.
+Create circle of _n_ nodes. Connect every node with _k_ nearest neighbours (left and right). Loop over every node clockwise. For every node look only at edges with neighbours right from it. Rewire edge with possibility _b_. Rewire to any other node it isn't already connected to without creating self-loop.
 
 [Barabasi-Albert](http://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
 Scale-free graph.
