@@ -17,6 +17,10 @@ Describes the way biological viruses, computer viruses, opinions, etc. may sprea
 ## Section 2
 Discusses the properties of SI/SIS and SIR models with homogenous mixing.
 ## Section 3
-Discusses the properties of SI/SIS and SIR models in different kind of network models with different degree distributions.
+Discusses the properties of SI,SIS and SIR models in different kind of network models with different degree distributions.
 Look at table 10.3 for most important formulas.
-In a large scale-free network, a virus can (almost) instantaniously reach most nodes. (if it reaches a hub, or superspreader).
+In a large scale-free network, a virus can (almost) instantaniously reach most nodes. (if it reaches a hub, or super-spreader).
+## Section 4
+Shows some real-world examples of networks. These real-world examples are scale-free/have a power-law distribution, which means that they can be very susceptible for a fast spread of a (biological/computer) virus.
+## Section 5
+...
