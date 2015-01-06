@@ -10,3 +10,13 @@ Create circle of _n_ nodes. Connect every node with _k_ nearest neighbours (left
 ## [Barabasi-Albert](http://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model)
 Scale-free graph.
 start with some (already connected) nodes. Add node one at a time. Add edges to already existing nodes with probability proportional to its degree.
+
+# Barabasi (Ch. 10)
+## Section 1
+Describes the way biological viruses, computer viruses, opinions, etc. may spread.
+## Section 2
+Discusses the properties of SI/SIS and SIR models with homogenous mixing.
+## Section 3
+Discusses the properties of SI/SIS and SIR models in different kind of network models with different degree distributions.
+Look at table 10.3 for most important formulas.
+In a large scale-free network, a virus can (almost) instantaniously reach most nodes. (if it reaches a hub, or superspreader).
