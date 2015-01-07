@@ -23,9 +23,9 @@ In a large scale-free network, a virus can (almost) instantaniously reach most n
 ## Section 4
 Shows some real-world examples of networks. These real-world examples are scale-free/have a power-law distribution, which means that they can be very susceptible for a fast spread of a (biological/computer) virus.
 ## Section 5
-There are a lot more factors that can have an impact on the spread. In a typical network, nodes arent always connected to eachother. Communication typically follows a power law (a lot of interaction in a certain period followed by long interevent times). Plus when A talks to B, and later B talks to C, A can infect C but not the other way around.
+There are a lot more factors that can have an impact on the spread. In a typical network, nodes arent always connected to eachother. Communication typically follows a power law (a lot of interaction in a certain period followed by long interevent times). Plus when A talks to B, and B later talks to C, A can infect C but not the other way around.
 
-Next to degree distribution, you could/should also take in account degree correlation. Hubs may have a bigger chance of being connected to other hubs (assortative) or the other way around (disassortative).
+Next to degree distribution, you could/should also take in account degree correlation. Hubs may have a bigger chance of being connected to other hubs (assortative) or the other way around (disassortative). This can have different effects on different kind of networks.
 
 So far we only talked about simple contagion, where just being in contact with one or more infected nodes can infect another node. Some spreading 'viruses' follow a more complex contagion. For example memes or opinions. They typically need a lot of connected nodes to be 'infected'.
 ## Section 6
